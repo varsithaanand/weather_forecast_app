@@ -2,6 +2,18 @@
 
 A desktop Weather Forecast Application built using **Java Swing** that fetches real-time weather information using the **OpenWeatherMap API**.
 
+## 🚀 Deployment / Download
+
+**GitHub Repository:**  
+https://github.com/varsithaanand/weather_forecast_app
+
+**Download the latest release:**  
+https://github.com/varsithaanand/weather_forecast_app/releases/latest
+
+Download the `weather-app-1.0.0.zip` file from the latest release, extract it, and run the JAR file after setting your OpenWeatherMap API key.
+
+> This is a Java Swing desktop application, so it is distributed as a downloadable application rather than hosted as a web application.
+
 ## ✨ Features
 
 - 🌍 Search weather by city name
@@ -100,9 +112,11 @@ Run the application:
 java -jar target\weather-app-1.0-SNAPSHOT.jar
 ```
 
-## 📦 Download
+## 📦 Download the Application
 
-A runnable release is available from the **GitHub Releases** section.
+Visit the latest GitHub Release:
+
+https://github.com/varsithaanand/weather_forecast_app/releases/latest
 
 Download:
 
@@ -110,7 +124,13 @@ Download:
 weather-app-1.0.0.zip
 ```
 
-Extract the ZIP file and run the JAR after setting your `OPENWEATHER_API_KEY` environment variable.
+Extract the ZIP file and run:
+
+```cmd
+java -jar weather-app-1.0-SNAPSHOT.jar
+```
+
+Make sure `OPENWEATHER_API_KEY` is configured before running the application.
 
 ## 🧪 Testing
 
